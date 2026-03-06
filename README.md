@@ -70,8 +70,9 @@ The application utilizes two separate `.env` files for security and separation o
 
 ```env
 DB_HOST=localhost
-DB_USER=slot_app_user
-DB_PASSWORD=secure_password_123
+DB_USER=root
+DB_PORT=3306
+DB_PASSWORD=DB_PWD
 DB_NAME=slot_booking_db
 PORT=5000
 ```
